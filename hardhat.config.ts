@@ -25,27 +25,37 @@ const config: HardhatUserConfig = {
       chainId: 84532,
     },
   },
-  etherscan: ETHERSCAN_API_KEY ? {
-    apiKey: ETHERSCAN_API_KEY,
-    customChains: [
-      {
-        network: "celoSepolia",
-        chainId: 44787,
-        urls: {
-          apiURL: "https://api-alfajores.celoscan.io/api",
-          browserURL: "https://alfajores.celoscan.io",
-        },
-      },
-      {
-        network: "baseSepolia",
-        chainId: 84532,
-        urls: {
-          apiURL: "https://api-sepolia.basescan.org/api",
-          browserURL: "https://sepolia.basescan.org",
-        },
-      },
-    ],
-  } : undefined,
+  etherscan: ETHERSCAN_API_KEY
+    ? {
+        apiKey: ETHERSCAN_API_KEY,
+        customChains: [
+          {
+            network: "sepolia",
+            chainId: 11155111,
+            urls: {
+              apiURL: "https://api-sepolia.etherscan.io/api",
+              browserURL: "https://sepolia.etherscan.io",
+            },
+          },
+          {
+            network: "celoSepolia",
+            chainId: 44787,
+            urls: {
+              apiURL: "https://api-alfajores.celoscan.io/api",
+              browserURL: "https://alfajores.celoscan.io",
+            },
+          },
+          {
+            network: "baseSepolia",
+            chainId: 84532,
+            urls: {
+              apiURL: "https://api-sepolia.basescan.org/api",
+              browserURL: "https://sepolia.basescan.org",
+            },
+          },
+        ],
+      }
+    : undefined,
 };
 
 export default config;
