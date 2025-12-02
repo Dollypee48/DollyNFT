@@ -1,0 +1,16 @@
+{
+  "name": "DollyNFT #16",
+  "description": "A unique DollyNFT collection item #16 from the DollyNFT collection",
+  "image": "ipfs://bafybeiemju44lvoxyiom5zwtxhylr7iq7vcudmhu32fokrf2tzledgqj2y",
+  "external_url": "",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "DollyNFT"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": "16"
+    }
+  ]
+}
